@@ -1,0 +1,104 @@
+# ============================================
+# ARCHIVOS DE SISTEMA
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# ============================================
+# BACKEND - SPRING BOOT
+# ============================================
+backend-springboot/target/
+backend-springboot/.mvn/
+backend-springboot/mvnw
+backend-springboot/mvnw.cmd
+*.jar
+*.war
+*.ear
+*.class
+*.log
+*.pid
+*.lock
+.spotless/
+.mvn/
+*.orig
+*.iml
+.idea/
+*.iws
+*.ipr
+*.swp
+*.swo
+
+# ============================================
+# FRONTEND - REACT
+# ============================================
+frontend-react/node_modules/
+frontend-react/dist/
+frontend-react/.vite/
+frontend-react/.env
+frontend-react/.env.local
+frontend-react/*.log
+frontend-react/build/
+frontend-react/.cache/
+frontend-react/coverage/
+
+# ============================================
+# PYTHON - MODELO IA
+# ============================================
+modelo-python/venv/
+modelo-python/__pycache__/
+modelo-python/*.pyc
+modelo-python/.pytest_cache/
+modelo-python/.coverage
+modelo-python/htmlcov/
+modelo-python/*.egg-info/
+modelo-python/dist/
+modelo-python/build/
+
+# ============================================
+# EDITORES Y ARCHIVOS TEMPORALES
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spotless/
+.classpath
+.project
+.settings/
+*.iml
+*.orig
+
+# ============================================
+# BASES DE DATOS LOCALES
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+*.mv.db
+*.trace.db
+*.lck
+
+# ============================================
+# ARCHIVOS DE COMPILACIÓN
+# ============================================
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# ============================================
+# ARCHIVOS DE CONFIGURACIÓN SENSIBLE
+# ============================================
+application.properties.local
+application-dev.properties
+application-prod.properties
+*.secret
+*.key
+*.pem
+*.crt
