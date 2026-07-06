@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:8080/api/productos';
+const API_URL = 'https://swifttask.tech/universidad/api/productos';
 
 export const predecirDemanda = async (datosProducto: any) => {
     const response = await axios.post(`${API_URL}/predict`, datosProducto);

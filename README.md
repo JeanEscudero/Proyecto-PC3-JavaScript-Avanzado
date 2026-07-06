@@ -1,4 +1,4 @@
-# 📦 SmartStock360 - Predicción de Demanda e Inventario
+obtenerProductos # 📦 SmartStock360 - Predicción de Demanda e Inventario
 
 > Sistema inteligente de predicción de demanda para gestión de inventario
 > **React + Spring Boot + Python FastAPI + Random Forest**
